@@ -1,0 +1,6 @@
+{
+  "name": "Wayframe",
+  "description": "A tactile slide-puzzle platformer where you arrange architectural level chunks during a planning phase, lock them in place, and run the maze.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
